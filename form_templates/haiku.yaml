@@ -1,0 +1,12 @@
+# Haiku: three lines of 5, 7, 5 syllables, no rhyme.
+name: haiku
+title: Haiku
+description: One 3-line stanza of 5, 7, 5 syllables, with no rhyme.
+stanza:
+  3: [1, 1]
+meter:
+  syllables: [5, 7, 5]
+  slack: 0
+  tolerance: 0
+rhyme:
+  schemes: []

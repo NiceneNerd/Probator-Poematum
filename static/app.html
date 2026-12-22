@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probator Poematum</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body class="workbench">
+<div id="app">
+  <header id="topbar">
+    <div class="title-block">
+      <h1 id="poem-title">Probator Poematum</h1>
+      <div id="byline" class="byline"></div>
+    </div>
+    <div id="form-badge" class="form-badge"></div>
+    <nav class="top-actions">
+      <a href="/" class="list-link">Poem list</a>
+      <button id="checks-btn" type="button">Checks</button>
+      <button id="sheet-btn" type="button">Make sheet</button>
+      <button id="poem-btn" type="button" hidden>Back to poem</button>
+    </nav>
+  </header>
+
+  <div id="notice" class="notice" hidden></div>
+  <div id="form-error-banner" class="notice error" hidden></div>
+
+  <main id="layout">
+    <section id="left-pane" class="pane">
+      <div id="poem-view">
+        <div id="structure-block"></div>
+        <div id="poem-body"></div>
+      </div>
+      <div id="sheet-view" hidden>
+        <div class="sheet-toolbar">
+          <a id="download-link" href="#" download>Download PDF</a>
+        </div>
+        <p id="sheet-error" class="notice error" hidden></p>
+        <iframe id="sheet-frame" title="Student sheet preview" src="about:blank"></iframe>
+      </div>
+      <div id="poem-notes"></div>
+      <section id="how-it-went">
+        <h2>How it went</h2>
+        <div id="summary-rows"></div>
+        <p id="language-unavailable" class="inline-warning" hidden></p>
+      </section>
+    </section>
+
+    <section id="right-pane" class="pane">
+      <div id="findings-pane">
+        <div class="findings-head">
+          <h2>Findings</h2>
+          <span id="findings-count" class="findings-count"></span>
+        </div>
+        <div id="findings-list"></div>
+        <div id="finding-detail" class="finding-detail" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="checks-backdrop" hidden></div>
+  <aside id="checks-panel" aria-label="Checks" hidden>
+    <header class="panel-head">
+      <h2>Checks</h2>
+      <button id="checks-close" type="button" class="secondary">Close</button>
+    </header>
+    <div class="panel-body">
+      <p id="checks-error" class="inline-error" hidden></p>
+
+      <section id="form-section">
+        <h3>Assignment form</h3>
+        <label class="field-label" for="form-select">Form</label>
+        <select id="form-select"></select>
+        <div id="form-description"></div>
+      </section>
+
+      <section id="overrides-section">
+        <h3>Per-poem overrides</h3>
+        <div id="overrides-controls"></div>
+        <button id="overrides-reset-all" type="button" class="secondary small">Reset all per-poem overrides</button>
+      </section>
+
+      <section id="checks-switches">
+        <h3>Checks</h3>
+        <div id="check-toggles"></div>
+      </section>
+
+      <section id="rules-section">
+        <h3>Rules</h3>
+        <div id="language-note"></div>
+        <div id="rules-list"></div>
+      </section>
+
+      <section id="words-section">
+        <h3>Ignored words</h3>
+        <div id="words-extra"></div>
+        <form id="add-word-form" class="add-word-form">
+          <input id="add-word-input" type="text" placeholder="Add a word to ignore" autocomplete="off">
+          <button id="add-word-button" type="submit">Add</button>
+        </form>
+        <details id="default-words">
+          <summary>Default ignored words</summary>
+          <div id="default-words-list" class="word-chips"></div>
+        </details>
+      </section>
+    </div>
+  </aside>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

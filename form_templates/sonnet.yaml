@@ -1,0 +1,13 @@
+# Shakespearean sonnet: 14 lines of iambic pentameter, ABAB CDCD EFEF GG.
+name: sonnet
+title: Shakespearean sonnet
+description: One 14-line stanza in iambic pentameter, rhyming ABAB CDCD EFEF GG.
+stanza:
+  14: [1, 1]
+meter:
+  syllables: [10]
+  slack: 0
+  tolerance: 0
+  iambic: true
+rhyme:
+  schemes: ["ABAB CDCD EFEF GG"]

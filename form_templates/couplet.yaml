@@ -1,0 +1,13 @@
+# Rhyming couplets: two lines of eight syllables, AA.
+name: couplet
+title: Rhyming couplets
+description: Two-line stanzas of eight syllables, rhyming AA.
+stanza:
+  2: [1, 10]
+meter:
+  syllables: [8]
+  slack: 0
+  tolerance: 1
+  iambic: true
+rhyme:
+  schemes: ["AA"]

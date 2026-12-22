@@ -1,0 +1,17 @@
+# Ballad metre: 8/6 with the classic one-syllable licence, ABCB or ABAB.
+name: ballad-meter
+title: Ballad meter
+description: 22-24 four-line stanzas (or 11-12 eight-line), 8/6 syllables with a one-syllable licence.
+stanza:
+  4: [22, 24]
+  8: [11, 12]
+meter:
+  syllables: [8, 6]
+  slack: 1
+  tolerance: 1
+  iambic: false
+  short_line:
+    every: 4
+    syllables: [4, 5]
+rhyme:
+  schemes: ["ABAB", "ABCB"]

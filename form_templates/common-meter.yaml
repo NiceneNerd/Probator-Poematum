@@ -1,0 +1,14 @@
+# Common metre: 8/6 syllables, ABAB or ABCB, 22-24 quatrains (or 11-12 doubled).
+name: common-meter
+title: Common meter
+description: 22-24 four-line stanzas (or 11-12 eight-line), 8/6 syllables, ABAB or ABCB.
+stanza:
+  4: [22, 24]
+  8: [11, 12]
+meter:
+  syllables: [8, 6]
+  slack: 0
+  tolerance: 2
+  iambic: true
+rhyme:
+  schemes: ["ABAB", "ABCB"]

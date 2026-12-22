@@ -1,0 +1,11 @@
+# Limerick: five lines, AABBA, three beats then two.
+name: limerick
+title: Limerick
+description: One 5-line stanza rhyming AABBA, with three strong beats then two.
+stanza:
+  5: [1, 1]
+meter:
+  beats: [3, 3, 2, 2, 3]
+  beat_tolerance: 1
+rhyme:
+  schemes: ["AABBA"]
